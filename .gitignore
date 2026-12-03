@@ -1,1 +1,68 @@
-Dados/Entrada/Vendas_de_uma_loja.csv
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+ 
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+ 
+# =========================
+# Pandas / Jupyter
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+ 
+# Ficheiros temporários
+*.tmp
+*.temp
+*.log
+ 
+# =========================
+# Ficheiros CSV
+# =========================
+*.csv
+*.csv.gz
+*.csv.zip
+ 
+# =========================
+# Dados e resultados
+# =========================
+data/raw/
+data/processed/
+output/
+outputs/
+results/
+ 
+# =========================
+# IDEs e editores
+# =========================
+.vscode/
+.idea/
+ 
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+ 
+# =========================
+# Configurações locais
+# =========================
+.env
+.env.*
+!.env.example
+ 
+# =========================
+# Distribuição Python
+# =========================
+dist/
+build/
+*.egg-info/
