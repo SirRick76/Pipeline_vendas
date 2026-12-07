@@ -46,11 +46,11 @@ def exportar_resultados(df_transformado, vendas_categoria, vendas_cidade,vendas_
     exportar_dados(df_transformado,pasta_saida / "vendas_tratadas.csv")
 
     #Exportar a análise por categoria
-    exportar_dados(vendas_categoria,pasta_saida / "vendas_tratadas.csv")
+    exportar_dados(vendas_categoria,pasta_saida / "vendas_por_categoria.csv")
     #Exportar a análise por cidade
-    exportar_dados(vendas_cidade,pasta_saida / "vendas_tratadas.csv")
+    exportar_dados(vendas_cidade,pasta_saida / "vendas_por_cidade.csv")
     #Exportar a análise por categoria
-    exportar_dados(vendas_vendedor,pasta_saida / "vendas_tratadas.csv")
+    exportar_dados(vendas_vendedor,pasta_saida / "vendas_por_vendedor.csv")
 
     print("\nExportação dos resultados concluída.")
 

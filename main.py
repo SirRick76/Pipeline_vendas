@@ -46,3 +46,14 @@ if dados_validos and calculos_validos:
     print("\n Validação concluida: todos os testes aprovados")
 else:
     print("\n Validação concluida: foram encontrados problemas")
+
+#Exportar os dados e os resultados das análises
+if dados_validos and calculos_validos:
+    exportar_resultados(
+        df_transformado,
+        vendas_categoria,
+        vendas_cidade,
+        vendas_vendedor,
+        PASTA_SAIDA
+    )
+else: print("Exportação cancelada: existem problemas nos dados.")

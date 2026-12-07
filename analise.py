@@ -67,7 +67,7 @@ def analisar_vendas_vendedor(df):
         DataFrame com os indicadores por vendedor
     
     """
-    resultado = df.groupby("Categoria").agg(
+    resultado = df.groupby("Vendedor").agg(
         Total_Vendas = ("ID_Venda", "count"),
         Quantidade_Vendida=("Quantidade", "sum"),
         Valor_Total=("Valor_Total","sum"),

@@ -12,4 +12,4 @@ FICHEIRO_ENTRADA = (PASTA_PROJETO/"Dados"/"Entrada"/"Vendas_de_uma_loja.csv")
 
 #caminho de saida
 
-PASTA_SAIDA = (PASTA_PROJETO/"DADOS"/"Saida")
+PASTA_SAIDA = (PASTA_PROJETO/"Dados"/"Saida")
